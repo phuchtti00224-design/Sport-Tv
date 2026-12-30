@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sport TV - Truyền hình thể thao</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;background:#080d17;color:white;
+font-family:Arial,sans-serif
+}
+header{
+background:#101a2b;padding:18px;
+font-size:24px;font-weight:bold;
+color:#22e69b
+}
+nav{
+display:flex;gap:10px;padding:15px;
+overflow-x:auto
+}
+button{
+background:#1c2a40;color:white;
+border:0;padding:13px 18px;
+border-radius:10px;font-size:15px
+}
+button:hover{background:#19b981}
+main{padding:15px}
+.player{
+background:black;border-radius:12px;
+overflow:hidden
+}
+video{width:100%;height:230px}
+h3{margin-top:20px}
+.channels{
+display:grid;grid-template-columns:1fr 1fr;
+gap:12px
+}
+.channel{
+background:#172338;padding:18px;
+border-radius:12px;text-align:center
+}
+.channel button{width:100%;margin-top:10px}
+footer{text-align:center;color:#888;padding:25px}
+</style>
+</head>
+<body>
+
+<header>⚽ SPORT TV</header>
+
+<nav>
+<button onclick="show('VTV')">VTV</button>
+<button onclick="show('VTV5')">VTV5</button>
+<button onclick="show('HTV')">HTV</button>
+<button onclick="show('Thể thao')">Thể thao</button>
+</nav>
+
+<main>
+<h3 id="name">📺 Chọn kênh truyền hình</h3>
+
+<div class="player">
+<video id="video" controls playsinline></video>
+</div>
+
+<h3>📡 Danh sách kênh</h3>
+
+<div class="channels">
+<div class="channel">
+📺 VTV
+<button onclick="show('VTV')">Xem kênh</button>
+</div>
+
+<div class="channel">
+📺 VTV5
+<button onclick="show('VTV5')">Xem kênh</button>
+</div>
+
+<div class="channel">
+📺 HTV
+<button onclick="show('HTV')">Xem kênh</button>
+</div>
+
+<div class="channel">
+⚽ Thể thao
+<button onclick="show('Thể thao')">Xem kênh</button>
+</div>
+</div>
+</main>
+
+<footer>SPORT TV • Truyền hình trực tuyến</footer>
+
+<script>
+function show(channel){
+document.getElementById("name").innerText=
+"📺 Kênh đang chọn: "+channel;
+alert("Bạn cần nguồn phát trực tuyến hợp pháp của kênh "+channel+" để xem.");
+}
+</script>
+
+</body>
+</html>
